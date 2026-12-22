@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1년차 마케팅 예산 배분</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;600&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{--motion-fast:160ms;--motion-step:480ms;--motion-hold:720ms;--motion-total:2880ms;--motion-ease:cubic-bezier(.2,.8,.2,1)}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:32px;background:#f5f5f5;color:#2d3142;font-family:'Geist', 'Noto Sans KR', sans-serif;word-break:keep-all}
+[data-motion-root]{width:min(100%,1000px);max-width:100%;min-width:0}
+h1{margin:0 0 8px;font:600 28px/1.3 'Noto Serif KR',serif}
+.lead{margin:0 0 16px;font-size:14px;color:#4f5d75}
+.diagram-container{width:100%;overflow-x:auto}
+svg{display:block;width:100%;min-width:1000px}
+.motion-ready [data-motion-item]{opacity:0;transform:translateY(8px);transition:opacity var(--motion-step) var(--motion-ease),transform var(--motion-step) var(--motion-ease)}
+.motion-ready [data-motion-item].is-visible,.motion-ready[data-frame="end"] [data-motion-item],.motion-ready[data-frame="static"] [data-motion-item]{opacity:1;transform:none}
+[data-motion-controls]{display:none;gap:8px;margin-top:8px}
+.motion-ready [data-motion-controls]{display:flex}
+[data-motion-controls][hidden]{display:none!important}
+[data-motion-controls] button{min-width:44px;min-height:44px;padding:8px 20px;border:1px solid #4f5d75;border-radius:6px;background:#fff;color:#2d3142;font:600 14px/1 'Geist', 'Noto Sans KR', sans-serif;cursor:pointer}
+[data-motion-controls] button:not([data-motion-action="replay"]){display:none}
+[data-motion-controls] button:focus-visible{outline:3px solid #4f5d75;outline-offset:2px}
+.notes{margin:16px 0 0;padding-top:12px;border-top:1px solid rgba(45,49,66,.12);font-size:12px;line-height:1.8;color:#4f5d75}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){[data-motion-item]{opacity:1!important;transform:none!important;transition:none!important}[data-motion-controls]{display:none!important}}
+@media print{[data-motion-controls]{display:none!important}[data-motion-item]{opacity:1!important;transform:none!important}.diagram-container{overflow:visible}svg{min-width:0}}
+</style>
+</head>
+<body>
+<main data-motion-root data-motion-mode="reveal" data-step-count="4" data-step-current="4" data-frame="static" data-static-frame="complete">
+<div class="diagram-container">
+<svg viewBox="0 0 1000 472" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="budget-title budget-desc">
+<title id="budget-title">1년차 마케팅 예산 배분</title>
+<desc id="budget-desc">검토 단계인 1년차 마케팅 예산 30만 달러는 인플루언서 40퍼센트, 숏폼 광고 26.7퍼센트, LA 팝업 23.3퍼센트, 마켓플레이스 광고 10퍼센트로 나뉜다.</desc>
+<rect width="1000" height="472" fill="#f5f5f5"/>
+<text x="8" y="32" text-anchor="start" fill="#4f5d75" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="600">랩시카 미국 1년차 마케팅 예산 배분안</text>
+<text x="8" y="96" text-anchor="start" fill="#2d3142" font-family="'Instrument Serif', 'Noto Serif KR', serif" font-size="64" font-weight="400">$300K</text>
+<rect x="688" y="24" width="304" height="80" rx="8" fill="#2d3142"/>
+<text x="840" y="62" text-anchor="middle" fill="#ffffff" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="24" font-weight="600">검토 단계 · 확정 아님</text>
+<text x="840" y="88" text-anchor="middle" fill="#ffffff" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400">6월 경영회의에서 확정 예정</text>
+<path d="M8 124 H992" stroke="rgba(45,49,66,.12)" fill="none"/>
+<g data-motion-item data-step="1" aria-label="인플루언서 $120K, 40%"><text x="184" y="174" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="600">인플루언서</text><rect x="200" y="152" width="528" height="32" rx="4" fill="#bf4520"/><text x="888" y="176" text-anchor="end" fill="#bf4520" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="24" font-weight="600">$120K</text><text x="992" y="174" text-anchor="end" fill="#bf4520" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="400">40%</text></g>
+<g data-motion-item data-step="2" aria-label="숏폼 광고 $80K, 26.7%"><text x="184" y="238" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="600">숏폼 광고</text><rect x="200" y="216" width="352" height="32" rx="4" fill="#a9adb8"/><text x="888" y="240" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="24" font-weight="600">$80K</text><text x="992" y="238" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="400">26.7%</text></g>
+<g data-motion-item data-step="3" aria-label="LA 팝업 $70K, 23.3%"><text x="184" y="302" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="600">LA 팝업</text><rect x="200" y="280" width="308" height="32" rx="4" fill="#a9adb8"/><text x="520" y="301" text-anchor="start" fill="#4f5d75" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="12" font-weight="400">공간 대행사 견적 $68K</text><text x="888" y="304" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="24" font-weight="600">$70K</text><text x="992" y="302" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="400">23.3%</text></g>
+<g data-motion-item data-step="4" aria-label="마켓플레이스 광고 $30K, 10%"><text x="184" y="366" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="600">마켓플레이스 광고</text><rect x="200" y="344" width="132" height="32" rx="4" fill="#a9adb8"/><text x="888" y="368" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="24" font-weight="600">$30K</text><text x="992" y="366" text-anchor="end" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="16" font-weight="400">10%</text></g>
+<path d="M8 416 H992" stroke="rgba(45,49,66,.12)" fill="none"/>
+<text x="8" y="448" text-anchor="start" fill="#2d3142" font-family="'Geist', 'Noto Sans KR', sans-serif" font-size="14" font-weight="400"><tspan font-weight="600">주요 일정</tspan>　3/16 검토 범위 제시 → 4/21 배분안 → 6월 예산 확정(예정) → 출시 9/15 또는 10/6(미확정) → 출시 2주 뒤 LA 팝업 10일</text>
+</svg>
+</div>
+<div data-motion-controls role="group" aria-label="재생">
+<button type="button" data-motion-action="prev">이전</button>
+<button type="button" data-motion-action="play" aria-pressed="false">재생</button>
+<button type="button" data-motion-action="pause" aria-pressed="true">멈춤</button>
+<button type="button" data-motion-action="next">다음</button>
+<button type="button" data-motion-action="replay">다시 재생</button>
+</div>
+<p class="sr-only" data-motion-status role="status" aria-live="polite" aria-atomic="true"></p>
+<div class="notes">
+비율은 $300K 대비 계산값입니다. LA 팝업 진행은 예산 확정을 전제로 합니다. (2026-04-27 기준)<br>
+근거 위키 노트: 마케팅 예산 · 출시 일정 · 2026-03-16 본부장 메일 - 진출 검토 지시 요약 · 2026-04-21 팝업 콘셉트 회의록 요약 · 2026-04-27 출시 준비 채널 대화 요약<br>
+원본: 2026-03-16 본부장 메일 - 진출 검토 지시.md · 2026-04-21 팝업 콘셉트 회의록.md · 2026-04-27 출시 준비 채널 대화.md
+</div>
+</main>
+<script data-diagram-controls>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const staticOverride = params.get('motion') === 'static' || document.documentElement.dataset.motion === 'static';
+      const requestedStep = params.get('step');
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+      document.fonts.ready.then(() => { document.documentElement.dataset.fontsReady = 'true'; });
+
+      document.querySelectorAll('[data-motion-root]').forEach((root) => {
+        const count = Number(root.dataset.stepCount);
+        const hold = parseFloat(getComputedStyle(root).getPropertyValue('--motion-hold')) || 720;
+        const parsedStep = requestedStep !== null && /^\d+$/.test(requestedStep) ? Number(requestedStep) : null;
+        const exactStep = params.get('motion') === 'step' && Number.isSafeInteger(parsedStep) && parsedStep >= 0 && parsedStep <= count ? parsedStep : null;
+        const items = [...root.querySelectorAll('[data-motion-item]')];
+        const labels = Array.from({ length: count + 1 }, (_, index) => index === 0
+          ? 'Ready'
+          : items.filter((item) => !item.hasAttribute('data-motion-decorative') && Number(item.dataset.step) === index)
+              .map((item) => item.getAttribute('aria-label')).join('; '));
+        const controls = root.querySelector('[data-motion-controls]');
+        const status = root.querySelector('[data-motion-status]');
+        const visibleStep = root.querySelector('[data-motion-step-label]');
+        let step = count;
+        let timer = 0;
+        let playing = false;
+        let stepBeforeReduce = 0;
+        let resumeAfterReduce = root.dataset.motionMode === 'reveal';
+
+        const buttons = (action) => controls.querySelector(`[data-motion-action="${action}"]`);
+        const clearClock = () => { window.clearTimeout(timer); timer = 0; };
+        const announce = () => { status.textContent = `Step ${step} of ${count}: ${labels[step] || 'Complete'}`; };
+        const setControlsAvailable = (available) => {
+          controls.hidden = !available;
+          controls.setAttribute('aria-hidden', String(!available));
+          controls.dataset.playbackDisabled = String(!available);
+          controls.querySelectorAll('button').forEach((control) => { control.disabled = !available; });
+        };
+
+        function render(next, userInitiated = false) {
+          step = Math.max(0, Math.min(count, next));
+          root.dataset.stepCurrent = String(step);
+          root.dataset.frame = step === count ? 'end' : step === 0 ? 'start' : 'step';
+          items.forEach((item) => {
+            const itemStep = Number(item.dataset.step);
+            item.classList.toggle('is-visible', itemStep <= step);
+            item.classList.toggle('is-current', itemStep === step);
+          });
+          if (visibleStep) visibleStep.textContent = String(step);
+          const unavailable = controls.dataset.playbackDisabled === 'true';
+          buttons('prev').disabled = unavailable || step === 0;
+          buttons('next').disabled = unavailable || step === count;
+          if (userInitiated) announce();
+        }
+
+        function pause(userInitiated = false) {
+          clearClock();
+          playing = false;
+          root.classList.remove('is-playing');
+          buttons('play').setAttribute('aria-pressed', 'false');
+          buttons('pause').setAttribute('aria-pressed', 'true');
+          if (userInitiated) status.textContent = `Paused at step ${step} of ${count}`;
+        }
+
+        function finish() {
+          pause(false);
+          root.dataset.frame = 'end';
+          status.textContent = `Complete · step ${count} of ${count}`;
+        }
+
+        function tick() {
+          if (!playing) return;
+          if (step >= count) { finish(); return; }
+          render(step + 1, false);
+          if (step >= count) { finish(); return; }
+          timer = window.setTimeout(tick, hold);
+        }
+
+        function play(fromStart = false, userInitiated = false) {
+          clearClock();
+          if (fromStart || step >= count) render(0, userInitiated);
+          playing = true;
+          root.classList.add('is-playing');
+          buttons('play').setAttribute('aria-pressed', 'true');
+          buttons('pause').setAttribute('aria-pressed', 'false');
+          timer = window.setTimeout(tick, hold);
+        }
+
+        controls.addEventListener('click', (event) => {
+          const button = event.target.closest('[data-motion-action]');
+          if (!button) return;
+          const action = button.dataset.motionAction;
+          if (action === 'play') play(false, true);
+          if (action === 'pause') pause(true);
+          if (action === 'replay') play(true, true);
+          if (action === 'prev') { pause(false); render(step - 1, true); }
+          if (action === 'next') { pause(false); render(step + 1, true); }
+        });
+
+        root.addEventListener('keydown', (event) => {
+          if (event.target.matches('input, textarea, select, a[href]')) return;
+          const keys = { ArrowLeft: step - 1, ArrowRight: step + 1, Home: 0, End: count };
+          if (event.code === 'Space' && !event.target.closest('button')) {
+            event.preventDefault();
+            playing ? pause(true) : play(false, true);
+            return;
+          }
+          if (!event.ctrlKey && !event.metaKey && !event.altKey && event.key.toLowerCase() === 'r') {
+            event.preventDefault();
+            play(true, true);
+            return;
+          }
+          if (!(event.key in keys)) return;
+          event.preventDefault();
+          pause(false);
+          render(keys[event.key], true);
+        });
+
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'hidden' && playing) pause(false);
+        });
+        reduce.addEventListener('change', (event) => {
+          if (event.matches && root.dataset.motionState !== 'reduced') {
+            stepBeforeReduce = step;
+            resumeAfterReduce = playing;
+          }
+          pause(false);
+          if (event.matches) {
+            setControlsAvailable(false);
+            render(count, false);
+            root.dataset.frame = 'static';
+            root.dataset.motionState = 'reduced';
+            status.textContent = 'Reduced motion · complete static frame · playback controls unavailable';
+          } else if (staticOverride || root.dataset.motionMode === 'none') {
+            setControlsAvailable(false);
+            render(count, false);
+            root.dataset.frame = 'static';
+            root.dataset.motionState = 'static';
+            status.textContent = 'Static frame · complete diagram · playback controls unavailable';
+          } else {
+            delete root.dataset.motionState;
+            if (exactStep !== null) {
+              setControlsAvailable(false);
+              render(exactStep, false);
+              root.dataset.frame = 'step';
+              root.dataset.motionState = 'test';
+              status.textContent = `Test frame · step ${step} of ${count} · playback controls unavailable`;
+            } else {
+              setControlsAvailable(true);
+              render(stepBeforeReduce, false);
+              status.textContent = `Ready · step ${step} of ${count}`;
+              if (resumeAfterReduce && root.dataset.motionMode === 'reveal') {
+                play(false, false);
+              }
+            }
+            resumeAfterReduce = false;
+          }
+        });
+
+        if (staticOverride) {
+          document.documentElement.dataset.motion = 'static';
+          pause(false);
+          setControlsAvailable(false);
+          render(count, false);
+          root.dataset.frame = 'static';
+          root.dataset.motionState = 'static';
+          status.textContent = 'Static frame · complete diagram · playback controls unavailable';
+        } else if (reduce.matches || root.dataset.motionMode === 'none') {
+          pause(false);
+          setControlsAvailable(false);
+          render(count, false);
+          root.dataset.frame = 'static';
+          root.dataset.motionState = reduce.matches ? 'reduced' : 'static';
+          status.textContent = reduce.matches
+            ? 'Reduced motion · complete static frame · playback controls unavailable'
+            : 'Static frame · complete diagram · playback controls unavailable';
+        } else if (exactStep !== null) {
+          document.documentElement.dataset.motion = 'step';
+          pause(false);
+          setControlsAvailable(false);
+          render(exactStep, false);
+          root.dataset.frame = 'step';
+          root.dataset.motionState = 'test';
+          status.textContent = `Test frame · step ${step} of ${count} · playback controls unavailable`;
+        } else if (root.dataset.motionMode === 'reveal') {
+          setControlsAvailable(true);
+          render(0, false);
+          play(false, false);
+        } else {
+          pause(false);
+          setControlsAvailable(true);
+          render(0, false);
+          status.textContent = `Ready · step 0 of ${count}`;
+        }
+        root.classList.add('motion-ready');
+      });
+    })();
+  </script>
+</body>
+</html>
