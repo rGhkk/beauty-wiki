@@ -27,3 +27,4 @@ sources: []
 - 2026-12-22 | 산출물 | 발표 스토리보드를 웹 슬라이드 8장으로 제작(시안 A) → outputs/deck/현지 런칭 캠페인 발표.html
 - 2026-12-22 | 산출물 | 발표 슬라이드 확정, 아티팩트 생성(비공개) → https://claude.ai/artifact/QdPgJvgMtVREvpGHbR3Fe2
 - 2026-12-22 | 산출물 | 확정 웹 슬라이드를 PowerPoint 8장으로 저장 → outputs/deck/현지 런칭 캠페인 발표.pptx
+- 2026-12-22 | 산출물 | 출시 준비 업무 흐름도(처음 계획 vs 라벨 지연 반영) → outputs/visuals/미국 출시 준비 업무 흐름도.html
