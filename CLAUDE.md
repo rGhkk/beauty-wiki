@@ -116,6 +116,11 @@ sources:                 # 이 노트가 근거로 삼은 원본 요약 노트
 - 위키 질문(Query)은 `wiki-query` 스킬로 한다.
 - 위키 점검(Lint)은 `wiki-lint` 스킬로 한다.
 
+### 교차 검증 기록
+- 교차 검증 기록은 실행마다 `cross-validation/<run_id>/rounds/r1`, `r2` …에 남긴다. `run_id`는 그 실행의 Orca Run ID를 쓰고, Run ID가 없으면 `run_YYYYMMDD-HHMMSS`로 만든다.
+- 새 실행은 새 `run_id` 폴더를 만들고 `r1`부터 시작한다. 이전 실행의 폴더는 고치거나 덮어쓰지 않는다.
+- 검증 기준 `cross-validation/criteria.md`는 모든 실행이 함께 쓴다.
+
 ### 산출물
 - 보고서·발표자료·시각 자료는 `outputs/`에 만든다. 파일 이름은 사람이 읽는 한글 이름으로 쓴다.
 - 산출물의 내용은 위키 노트를 근거로 하고, 끝에 근거로 쓴 위키 노트 목록을 남긴다.
